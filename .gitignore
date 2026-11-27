@@ -1,0 +1,7 @@
+/build/
+*.asar
+*.asar.*
+*.exe
+*.ttf
+*.otf
+Thumbs.db
