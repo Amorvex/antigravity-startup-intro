@@ -50,4 +50,5 @@ This writes `build/light.webm` and `build/dark.webm`. Set `RELEASE_CHROME` to po
 
 ## License
 
-The project source code is available under the [MIT License](LICENSE). Google, Gemini, and Antigravity are names or marks of their respective owners. This is an unofficial community customization.
+The source code is licensed under the [MIT License](LICENSE).
+This is an independent community project for Google Antigravity.
